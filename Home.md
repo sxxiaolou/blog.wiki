@@ -1,3 +1,5 @@
 Welcome to the blog wiki!
-# centos
-# linux
+
+centos
+
+code_style
