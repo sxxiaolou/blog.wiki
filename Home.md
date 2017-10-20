@@ -4,4 +4,4 @@ centos
 
 code_style
 
-xshell
+[xshell](https://github.com/sxxiaolou/blog/wiki/xshell)
