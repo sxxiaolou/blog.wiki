@@ -1,6 +1,6 @@
 Welcome to the blog wiki!
 
-centos
+[centos](https://github.com/sxxiaolou/blog/wiki/centos)
 
 code_style
 
