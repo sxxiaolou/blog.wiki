@@ -5,3 +5,5 @@ Welcome to the blog wiki!
 code_style
 
 [xshell](https://github.com/sxxiaolou/blog/wiki/xshell)
+
+[memcached](https://github.com/sxxiaolou/blog/wiki/memcached)
