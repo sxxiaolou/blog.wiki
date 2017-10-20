@@ -1,7 +1,7 @@
 ## centos6.5
 ### 设置静态ip
 1. vim /etc/sysconfig/network-scripts/ifcfg-eth0  
-DEVICE=eth0  >描述网卡对应的设备别名  
+DEVICE=eth0  #描述网卡对应的设备别名  
 BOOTPROTO=static  
 #设置网卡获得 ip 的方式，选项：static【静态指定】、dhcp【协议】、bootp【协议】
 HWADDR=00:0c:29:24:e2:1b  
