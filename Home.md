@@ -9,3 +9,5 @@ code_style
 [memcached](https://github.com/sxxiaolou/blog/wiki/memcached)
 
 [linux](https://github.com/sxxiaolou/blog/wiki/linux)
+
+[mysql](https://github.com/sxxiaolou/blog/wiki/mysql)
