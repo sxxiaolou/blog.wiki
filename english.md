@@ -1,1 +1,1 @@
-insights
+insights 见解 看法  
