@@ -1,7 +1,5 @@
 Welcome to the blog wiki!
 
-眼睛保护色 85 123 205
-
 [centos](https://github.com/sxxiaolou/blog/wiki/centos)
 
 code_style
