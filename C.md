@@ -3,5 +3,3 @@
 [typedef struct](http://www.cnblogs.com/qyaizs/articles/2039101.html)  
 [typedef struct *指针](http://blog.sina.com.cn/s/blog_5f70c7060101201e.html)  
 [static 用法](http://blog.csdn.net/keyeagle/article/details/6708077)  
-[指针 和 指针的指针 理解【1】](http://blog.csdn.net/xgbing/article/details/630437)  
-[指针 和 指针的指针 理解【2】](http://bbs.byr.cn/#!article/CPP/4470)  
