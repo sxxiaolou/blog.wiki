@@ -2,7 +2,7 @@ Welcome to the blog wiki!
 
 [centos](https://github.com/sxxiaolou/blog/wiki/centos)
 
-[CodeStyle](https://github.com/sxxiaolou/blog/wiki/CodeStyle)
+[codeStyle](https://github.com/sxxiaolou/blog/wiki/CodeStyle)
 
 [xshell](https://github.com/sxxiaolou/blog/wiki/xshell)
 
