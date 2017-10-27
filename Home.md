@@ -1,13 +1,13 @@
 Welcome to the blog wiki!
 
-[centos](https://github.com/sxxiaolou/blog/wiki/centos)
+[Centos](https://github.com/sxxiaolou/blog/wiki/centos)
 
-[codeStyle](https://github.com/sxxiaolou/blog/wiki/CodeStyle)
+[CodeStyle](https://github.com/sxxiaolou/blog/wiki/CodeStyle)
 
-[xshell](https://github.com/sxxiaolou/blog/wiki/xshell)
+[Xshell](https://github.com/sxxiaolou/blog/wiki/xshell)
 
-[memcached](https://github.com/sxxiaolou/blog/wiki/memcached)
+[Memcached](https://github.com/sxxiaolou/blog/wiki/memcached)
 
-[linux](https://github.com/sxxiaolou/blog/wiki/linux)
+[Linux](https://github.com/sxxiaolou/blog/wiki/linux)
 
-[mysql](https://github.com/sxxiaolou/blog/wiki/mysql)
+[Mysql](https://github.com/sxxiaolou/blog/wiki/mysql)
