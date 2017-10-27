@@ -10,4 +10,4 @@
 
 除了命名统一外，还有一行代码最大的宽度，函数的连续调用长度等，头文件的包含风格，也最好有一个约定。类的出现时间，创建人名，最好也加上，看起来没用，但到了追踪问题时，就能看出时间线的好处。
 
-[C++Style](https://github.com/sxxiaolou/blog/issues/4)
+[C++【style】](https://github.com/sxxiaolou/blog/issues/4)
