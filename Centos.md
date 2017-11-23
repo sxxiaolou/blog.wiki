@@ -5,3 +5,4 @@
 1. systemctl stop firewalls 关闭防火墙
 2. yum install iptables-services 安装ipatables
 3. systemctl start iptables 开启iptables
+4. netstat -ntlp 列出所有端口
