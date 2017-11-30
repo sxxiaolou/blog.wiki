@@ -7,7 +7,7 @@ yum install lsof –y
 ## 分配swap缓存
 dd if=/dev/zero of=/swapfile bs=1024 count=1024000  //分配1G  
 mkswap /swapfile //制作swap文件  
-swapon kwxgd //让Swap文件生效  
+swapon swapfile //让Swap文件生效  
 swapon -s //查看当前SWAP  
 
 ## 编译命令
