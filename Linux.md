@@ -2,6 +2,7 @@
 yum install lsof –y  
 [lsof 命令详解](https://www.cnblogs.com/ggjucheng/archive/2012/01/08/2316599.html)
 ## netstat -ntlp（查看端口号）
+## [linux内存使用情况](https://pewae.com/2017/07/how-to-add-swap-on-centos-7.html)
 
 -c  
 只是编译不链接，生成目标文件“.o”  
