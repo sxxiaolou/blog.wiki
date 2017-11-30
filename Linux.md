@@ -4,6 +4,13 @@ yum install lsof –y
 ## netstat -ntlp（查看端口号）
 ## [linux内存使用情况](https://pewae.com/2017/07/how-to-add-swap-on-centos-7.html)
 
+## 分配swap缓存
+dd if=/dev/zero of=/swapfile bs=1024 count=1024000  //分配1G  
+mkswap /swapfile //制作swap文件  
+swapon kwxgd //让Swap文件生效  
+swapon -s //查看当前SWAP  
+
+## 编译命令
 -c  
 只是编译不链接，生成目标文件“.o”  
 
