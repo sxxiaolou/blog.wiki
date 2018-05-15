@@ -4,4 +4,4 @@
 [typedef struct *指针](http://blog.sina.com.cn/s/blog_5f70c7060101201e.html)  
 [static 用法](http://blog.csdn.net/keyeagle/article/details/6708077)  
 [指针【重点看2,3】](http://blog.csdn.net/xgbing/article/details/630437)  
-[大端小端](https://github.com/sxxiaolou/blog/issues/1)
+[大端小端](https://github.com/sxxiaolou/blog/issues/1)  
