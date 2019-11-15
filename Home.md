@@ -11,3 +11,5 @@ Welcome to the blog wiki!
 [Linux](https://github.com/sxxiaolou/blog/wiki/linux)
 
 [Mysql](https://github.com/sxxiaolou/blog/wiki/mysql)
+
+[Nginx](https://github.com/sxxiaolou/blog/wiki/Nginx)
